@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Demo AI generated landscape</title>
+  <desc id="desc">A sample fantasy garden scene used when live image generation is unavailable.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.48" stop-color="#f8c77e"/>
+      <stop offset="1" stop-color="#3f8f76"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff9ff"/>
+      <stop offset="0.45" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.2" r="0.25">
+      <stop offset="0" stop-color="#fff7ad"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="740" cy="190" r="190" fill="url(#sun)"/>
+  <path d="M0 468 C160 305 300 346 436 462 C584 588 756 320 1024 426 L1024 1024 L0 1024 Z" fill="#14532d"/>
+  <path d="M0 548 C176 410 306 442 454 552 C618 674 792 432 1024 506 L1024 1024 L0 1024 Z" fill="#166534"/>
+  <path d="M0 665 C170 572 340 612 474 696 C646 806 802 634 1024 690 L1024 1024 L0 1024 Z" fill="#15803d"/>
+  <path d="M575 360 C555 458 540 540 555 650 C568 748 642 818 642 1024 L842 1024 C835 824 777 742 790 624 C801 512 786 432 758 350 C714 386 638 390 575 360 Z" fill="url(#water)"/>
+  <path d="M620 376 C600 476 604 588 622 688 C634 756 695 842 700 1024" fill="none" stroke="#e0faff" stroke-width="22" stroke-linecap="round" opacity="0.8" filter="url(#soft)"/>
+  <path d="M172 704 C184 596 198 502 248 418 C304 502 326 602 334 724 Z" fill="#064e3b"/>
+  <path d="M78 746 C90 648 118 558 168 468 C218 560 246 650 254 760 Z" fill="#0f5132"/>
+  <path d="M856 720 C866 622 900 528 950 456 C990 554 1010 638 1018 742 Z" fill="#064e3b"/>
+  <path d="M300 788 C376 746 480 750 556 800 C650 864 764 860 866 804 C940 764 1002 788 1024 802 L1024 1024 L0 1024 L0 826 C88 792 190 846 300 788 Z" fill="#365314"/>
+  <circle cx="230" cy="792" r="18" fill="#f9a8d4"/>
+  <circle cx="274" cy="826" r="14" fill="#fde68a"/>
+  <circle cx="842" cy="814" r="16" fill="#f0abfc"/>
+  <circle cx="894" cy="788" r="13" fill="#fef08a"/>
+  <path d="M430 770 C448 736 488 736 504 770 C482 792 452 792 430 770 Z" fill="#facc15"/>
+  <circle cx="468" cy="704" r="28" fill="#7c2d12"/>
+  <path d="M468 732 L468 824" stroke="#7c2d12" stroke-width="24" stroke-linecap="round"/>
+  <path d="M402 778 C434 752 500 752 534 778" fill="none" stroke="#2563eb" stroke-width="20" stroke-linecap="round"/>
+  <path d="M450 824 C440 862 426 900 410 936" stroke="#1e3a8a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M486 824 C510 858 536 890 564 918" stroke="#1e3a8a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M0 950 C160 910 330 942 512 936 C694 930 846 884 1024 924 L1024 1024 L0 1024 Z" fill="#4d7c0f"/>
+</svg>
